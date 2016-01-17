@@ -7,7 +7,7 @@ and looks like a [great potential](http://coub.com/view/aedkc)!
 ## Small contribution guide:
 
 What we try to achieve - is to create "coordinate system" for async programming which is **simple for people**.
-Let's do our work same way:
+Let's do our work in a same way:
 - there should be some simple system of coordinates - to understand each other easily
 - it should be intuitive = close to principles which people use in casual communication
 
