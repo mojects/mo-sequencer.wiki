@@ -1,0 +1,17 @@
+Prototype has pretty limited abilities.
+Though it already simplifies async code a lot
+and looks like a [great potential]:"http://coub.com/view/aedkc"!
+
+...
+
+## Small contribution guide:
+
+What we try to achieve - is to create "coordinate system" for async programming which is **simple for people**.
+Let's do our work same way:
+- there should be some simple system of coordinates - to understand each other easily
+- it should be intuitive = close to principles which people use in casual communication
+
+Desirable:
+- clear function and variable names, which explains sense
+- not more than 100 lines per file and 20 lines per function
+- use CamelCase (it's just common for js)
