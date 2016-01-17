@@ -13,5 +13,5 @@ Let's do our work in a same way:
 
 Desirable:
 - give clear function and variable names, which explains sense
-- try to write not more than 100 lines per file and 20 lines per function
+- try to put not more than 100 lines per file and 20 lines per function
 - use CamelCase (it's just common for js)
