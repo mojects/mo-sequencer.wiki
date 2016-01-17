@@ -1,6 +1,6 @@
 Prototype has pretty limited abilities.
 Though it already simplifies async code a lot
-and looks like a [great potential]:"http://coub.com/view/aedkc"!
+and looks like a [great potential](http://coub.com/view/aedkc)!
 
 ...
 
