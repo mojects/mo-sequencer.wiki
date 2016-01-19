@@ -15,12 +15,12 @@ Thoughts:
 * http://esprima.org/
 * https://www.google.com.ua/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=parser+js
 
-Above is list of tools which may fit, though this is open question (maybe there is some other cool approach for getting to our goal).
+Above is a list of tools which may fit, though this is open question (maybe there is some other cool approach for getting to our goal).
 
 ## From what to start
 
 The best first step seems to be - play with tools which may fit.
-For example, make some prototype using interpreter or parsing library, which allow to:
+For example, make some draft code using interpreter or parsing library, which allows to:
 
 Execute conditions:
 ```js
