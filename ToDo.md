@@ -17,6 +17,57 @@ Thoughts:
 
 Above is list of tools which may fit, though this is open question (maybe there is some other cool approach for getting to our goal).
 
+First step should be try to play with tools which may fit.
+For example, make some prototype, which allow to:
+
+Execute conditions:
+```js
+// (~˘▾˘)~ mo-sequencer: ~~ is call of async function; ~! is call of promise
+sequencer((__o, __0) => { eval(__o)}, () => {
+  if(false) ~~increment();
+  assert.equal(~~increment(), 1);
+});
+// Note: assert - is assertion library for chai - one of approach for testing
+
+var accumulator = 0;
+function increment(callback) {
+  setTimeout(function() {
+    accumulator++;
+    callback(null, accumulator);
+  }, 1);
+}
+```
+
+Declare sub-functions:
+```js
+// (~˘▾˘)~ mo-sequencer: ~~ is call of async function; ~! is call of promise
+sequencer((__o, __0) => { eval(__o)}, () => {
+  assert.equal(~~asyncMultiplier(1), 2);
+
+  function asyncMultiplier(number, callback) {
+    setTimeout(function() {
+      callback(null, number * 2);
+    }, 1);
+  }
+});
+```
+
+Declare variables:
+```js
+// (~˘▾˘)~ mo-sequencer: ~~ is call of async function; ~! is call of promise
+sequencer((__o, __0) => { eval(__o)}, () => {
+  var result;
+  result = ~~asyncMultiplier(1);
+  assert.equal(result, 2);
+});
+
+function asyncMultiplier(number, callback) {
+  setTimeout(function() {
+    callback(null, number * 2);
+  }, 1);
+}
+```
+
 ## Other features
 
 "Surprised eyes" construction looks a bit ugly and such option like babel sugar may be helpful.
