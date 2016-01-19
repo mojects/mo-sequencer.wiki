@@ -19,7 +19,7 @@ Above is list of tools which may fit, though this is open question (maybe there 
 
 ## From what to start
 
-The best first step seems to be to try to play with tools which may fit.
+The best first step seems to be - play with tools which may fit.
 For example, make some prototype using interpreter or parsing library, which allow to:
 
 Execute conditions:
