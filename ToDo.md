@@ -15,7 +15,7 @@ Thoughts:
 * http://esprima.org/
 * https://www.google.com.ua/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=parser+js
 
-Maybe we need to use one of tools listed above, though this is open question for now.
+Above is list of tools which may fit, though this is open question (maybe there is some other cool approach for getting to our goal).
 
 ## Other features
 
