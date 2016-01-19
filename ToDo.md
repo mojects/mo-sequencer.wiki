@@ -19,4 +19,4 @@ Above is list of tools which may fit, though this is open question (maybe there 
 
 ## Other features
 
-"Surprised eyes" construction looks a bit ugly and such things like babel sugar may be useful.
+"Surprised eyes" construction looks a bit ugly and such option like babel sugar may be helpful.
