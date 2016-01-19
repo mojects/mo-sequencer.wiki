@@ -19,6 +19,8 @@ Above is a list of tools which may fit, though this is open question (maybe ther
 
 ## From what to start
 
+Take a quick look at [[Contribution guide]]
+
 The best first step seems to be - play with tools which may fit.
 For example, make some draft code using interpreter or parsing library, which allows to:
 
