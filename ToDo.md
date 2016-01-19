@@ -70,6 +70,8 @@ function asyncMultiplier(number, callback) {
 }
 ```
 
+If chosen library allows to do it smooth ([just like a silk](https://www.youtube.com/watch?v=2J5xs2ukksE)) - then we can go on and use it for all further constructions.
+
 ## Other features
 
 "Surprised eyes" construction looks a bit ugly and such option like babel sugar may be helpful.
