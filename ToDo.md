@@ -17,6 +17,8 @@ Thoughts:
 
 Above is list of tools which may fit, though this is open question (maybe there is some other cool approach for getting to our goal).
 
+## From what to start
+
 First step should be try to play with tools which may fit.
 For example, make some prototype, which allow to:
 
