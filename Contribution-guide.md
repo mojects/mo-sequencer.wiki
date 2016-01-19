@@ -2,7 +2,7 @@ Prototype has pretty limited abilities.
 Though it already simplifies async code a lot
 and looks like a [great potential](http://coub.com/view/aedkc)!
 
-...
+In [[ToDo]] list we have plan of things to do so we can have sequencer usable with any js construction.
 
 ## Small contribution guide:
 
