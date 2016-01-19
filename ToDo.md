@@ -19,8 +19,8 @@ Above is list of tools which may fit, though this is open question (maybe there 
 
 ## From what to start
 
-First step should be try to play with tools which may fit.
-For example, make some prototype, which allow to:
+The best first step seems to be to try to play with tools which may fit.
+For example, make some prototype using interpreter or parsing library, which allow to:
 
 Execute conditions:
 ```js
