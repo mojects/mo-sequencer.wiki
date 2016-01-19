@@ -7,7 +7,7 @@ This is pretty _blind_ approach, because it do not recognises if instruction is 
 
 ## "Smart parsing"
 
-Seems that we need to parse js, as js interpreters do, using ability to understand which instruction does what and if/how many times/when we need to do async call.
+Therefore we need somehow parse js, for example like js interpreters do, using ability to understand which instruction does what and if/how many times/when we need to do async call.
 
 Thoughts:
 * https://github.com/NeilFraser/JS-Interpreter
